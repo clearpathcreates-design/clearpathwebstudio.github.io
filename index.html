@@ -3,42 +3,246 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
-  <title>My Dream Website</title>
+  <title>ClearPath Web Studio</title>
+
   <style>
     body {
       margin: 0;
-      font-family: Arial, sans-serif;
-      background: #0d0d0d;
+      font-family: 'Inter', sans-serif;
+      background: #0a0a0a;
       color: #fff;
-      padding: 40px;
     }
-    h1 {
-      font-size: 3rem;
-      margin-bottom: 10px;
+
+    /* NAVIGATION */
+    nav {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 25px 8vw;
+      background: rgba(0,0,0,0.4);
+      backdrop-filter: blur(10px);
+      position: sticky;
+      top: 0;
+      z-index: 10;
     }
-    p {
+    nav h1 {
+      font-size: 1.4rem;
+      letter-spacing: 0.05em;
+      background: linear-gradient(90deg, #8b5cf6, #06b6d4);
+      -webkit-background-clip: text;
+      color: transparent;
+    }
+    nav a {
+      margin-left: 25px;
+      text-decoration: none;
+      color: #ccc;
+      font-size: 0.95rem;
+    }
+    nav a:hover {
+      color: #fff;
+    }
+
+    /* HERO SECTION */
+    .hero {
+      padding: 120px 8vw;
+      text-align: left;
+      max-width: 900px;
+    }
+    .hero h2 {
+      font-size: 3.2rem;
+      line-height: 1.1;
+      margin-bottom: 20px;
+    }
+    .highlight {
+      background: linear-gradient(90deg, #8b5cf6, #06b6d4);
+      -webkit-background-clip: text;
+      color: transparent;
+    }
+    .hero p {
+      color: #bbb;
+      font-size: 1.1rem;
       max-width: 600px;
       line-height: 1.6;
-      color: #ccc;
+      margin-bottom: 40px;
     }
     .btn {
       display: inline-block;
-      margin-top: 20px;
-      padding: 12px 24px;
-      background: #6a5acd;
+      padding: 14px 28px;
+      background: #8b5cf6;
       color: #fff;
       border-radius: 8px;
       text-decoration: none;
-      font-weight: bold;
+      font-weight: 600;
+      transition: 0.2s;
     }
     .btn:hover {
-      background: #7b6df0;
+      background: #a78bfa;
+    }
+
+    /* SERVICES SECTION */
+    .services {
+      padding: 80px 8vw;
+    }
+    .services h3 {
+      font-size: 2rem;
+      margin-bottom: 40px;
+    }
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+      gap: 25px;
+    }
+    .card {
+      background: #111;
+      padding: 25px;
+      border-radius: 12px;
+      border: 1px solid #222;
+      transition: 0.2s;
+    }
+    .card:hover {
+      transform: translateY(-6px);
+      border-color: #8b5cf6;
+      box-shadow: 0 0 20px rgba(139, 92, 246, 0.3);
+    }
+    .card-title {
+      font-size: 1.3rem;
+      margin-bottom: 10px;
+    }
+    .card-desc {
+      color: #aaa;
+      font-size: 0.95rem;
+      line-height: 1.5;
+    }
+
+    /* PORTAL SECTION */
+    .portal {
+      padding: 80px 8vw;
+      background: #0d0d0d;
+      border-top: 1px solid #222;
+    }
+    .portal h3 {
+      font-size: 2rem;
+      margin-bottom: 40px;
+    }
+    .portal-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+      gap: 20px;
+    }
+    .portal-card {
+      background: #111;
+      padding: 25px;
+      border-radius: 12px;
+      border: 1px solid #222;
+      transition: 0.2s;
+      cursor: pointer;
+    }
+    .portal-card:hover {
+      transform: translateY(-6px);
+      border-color: #06b6d4;
+      box-shadow: 0 0 20px rgba(6, 182, 212, 0.3);
+    }
+    .portal-title {
+      font-size: 1.2rem;
+      margin-bottom: 8px;
+    }
+    .portal-desc {
+      font-size: 0.9rem;
+      color: #aaa;
+    }
+
+    /* FOOTER */
+    footer {
+      padding: 30px 8vw;
+      text-align: center;
+      color: #777;
+      border-top: 1px solid #222;
+      margin-top: 60px;
     }
   </style>
 </head>
+
 <body>
-  <h1>Welcome to My Dream Website</h1>
-  <p>This is the beginning of something amazing. Built on GitHub Pages, fully customizable, and completely free.</p>
-  <a class="btn" href="#">Get Started</a>
+
+  <!-- NAVIGATION -->
+  <nav>
+    <h1>ClearPath Web Studio</h1>
+    <div>
+      <a href="#services">Services</a>
+      <a href="#portal">Portal</a>
+      <a href="#contact">Contact</a>
+    </div>
+  </nav>
+
+  <!-- HERO -->
+  <section class="hero">
+    <h2>Building clean, modern, and powerful digital experiences with <span class="highlight">clarity and purpose</span>.</h2>
+    <p>ClearPath Web Studio helps brands, creators, and businesses build websites that feel intentional, intuitive, and unforgettable.</p>
+    <a class="btn" href="#services">Explore Services</a>
+  </section>
+
+  <!-- SERVICES -->
+  <section class="services" id="services">
+    <h3>What We Do</h3>
+    <div class="grid">
+      <div class="card">
+        <div class="card-title">Custom Websites</div>
+        <div class="card-desc">Beautiful, responsive websites built with clean code and modern design principles.</div>
+      </div>
+
+      <div class="card">
+        <div class="card-title">Brand Portals</div>
+        <div class="card-desc">Centralized hubs for your content, tools, and digital identity.</div>
+      </div>
+
+      <div class="card">
+        <div class="card-title">E‑Commerce Setup</div>
+        <div class="card-desc">Sell products or services with smooth, user‑friendly checkout experiences.</div>
+      </div>
+
+      <div class="card">
+        <div class="card-title">Ongoing Support</div>
+        <div class="card-desc">Updates, improvements, and long‑term partnership to keep your site thriving.</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- PORTAL -->
+  <section class="portal" id="portal">
+    <h3>Your Portal</h3>
+    <div class="portal-grid">
+
+      <div class="portal-card">
+        <div class="portal-title">Dashboard</div>
+        <div class="portal-desc">Your stats, tools, and quick access links.</div>
+      </div>
+
+      <div class="portal-card">
+        <div class="portal-title">Projects</div>
+        <div class="portal-desc">Everything you're building, organized beautifully.</div>
+      </div>
+
+      <div class="portal-card">
+        <div class="portal-title">Store</div>
+        <div class="portal-desc">A place to sell your products or services.</div>
+      </div>
+
+      <div class="portal-card">
+        <div class="portal-title">Community</div>
+        <div class="portal-desc">A hub for your people — chat, updates, and more.</div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer id="contact">
+    © <span id="year"></span> ClearPath Web Studio — All Rights Reserved
+  </footer>
+
+  <script>
+    document.getElementById('year').textContent = new Date().getFullYear();
+  </script>
+
 </body>
 </html>
